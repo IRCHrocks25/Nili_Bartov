@@ -1,4 +1,7 @@
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def home(request):
-    return HttpResponse("Hello, world! This is myApp inside myProject 🚀")
+    context = {
+        'site_name': 'The Business of Coaching'
+    }
+    return render(request, 'pages/home.html', context)
